@@ -1,0 +1,45 @@
+UCI Mammographic Mass dataset: meanings of the columns and codes
+File: mammographic_masses.data (comma-separated, no header row)
+Missing values are written as ?
+
+Column order in the file:
+BI-RADS: ordinal, non-predictive (do not use as a model feature)
+Age: integer
+Shape: nominal
+Margin: nominal
+Density: ordinal
+Severity: binary target
+
+BI-RADS assessment
+  Ordinal score from 1 to 5. UCI marks it as non-predictive,
+  so it is NOT used as a feature in the models.
+  Values outside 1-5 are data quality issues to report.
+
+Age
+  Patient age in years (integer).
+
+Shape
+  1 = round
+  2 = oval
+  3 = lobular
+  4 = irregular
+
+Margin
+  1 = circumscribed
+  2 = microlobulated
+  3 = obscured
+  4 = ill-defined
+  5 = spiculated
+
+Density
+  1 = high
+  2 = iso
+  3 = low
+  4 = fat-containing
+
+Severity (the target we predict)
+  0 = benign
+  1 = malignant
+
+Source: UCI Machine Learning Repository, Mammographic Mass dataset
+(add the page URL and the date you downloaded the file)
