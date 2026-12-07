@@ -41,7 +41,7 @@ endorsed by the dataset creators or UCI.
 
 
 ## Snowflake features used
-| Feature | What I did | Where |
+| Feature | What is done | file |
 |---|---|---|
 | Virtual warehouse | X-Small, auto-suspend 60 s, auto-resume | sql/01_setup.sql |
 | Resource monitor | Credit cap: notify at 80%, suspend at 100% | sql/01_setup.sql |
