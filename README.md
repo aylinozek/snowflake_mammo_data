@@ -51,3 +51,5 @@ endorsed by the dataset creators or UCI.
 | Data quality checks | Missing values, out-of-range values, model views | sql/04_quality_checks.sql |
 | CTEs, window functions, HAVING, UNION ALL | Statistics and malignancy rates | sql/05_analysis.sql |
 | Roles and grants | Read-only analyst role; access tested with secondary roles off | sql/06_governance.sql |
+| Time Travel | Restoring data using time travel feature, retention time adjustment | sql/07_clone_time_travel.sql |
+| VARIANT and FLATTEN | load and unpack the data dictionary | sql/08_variant_json.sql |
