@@ -53,3 +53,5 @@ endorsed by the dataset creators or UCI.
 | Roles and grants | Read-only analyst role; access tested with secondary roles off | sql/06_governance.sql |
 | Time Travel | Restoring data using time travel feature, retention time adjustment | sql/07_clone_time_travel.sql |
 | VARIANT and FLATTEN | load and unpack the data dictionary | sql/08_variant_json.sql |
+|Snowpark DataFrame API, to_pandas | | 01_snowpark_eda.ipynb |
+|scikit-learn on Snowflake-sourced data and write_pandas | predictions table | 02_models.ipynb |
