@@ -82,7 +82,7 @@ kNN and neural network results.
 <img src="docs/figures/05_spearman.png" width="400">
 *Ordered variables only (age, density, BI-RADS, severity). Shape and margin are nominal.*
 
-<img src="docs/figures/06_knn_k_curve.png" width="400">
+<img src="docs/figures/knn_k_curve.png" width="400">
 *Cross-validated ROC-AUC for different numbers of neighbours (training rows only).*
 
 ### Model results
