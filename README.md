@@ -67,7 +67,7 @@ kNN and neural network results.
 
 ### Figures
 
-![Class balance](docs/figures/01_class_balance.png)
+<img src="docs/figures/01_class_balance.png" width="400">
 *516 benign (53.7%) and 445 malignant (46.3%) cases.*
 
 ![Age by severity](docs/figures/02_age_by_severity.png)
