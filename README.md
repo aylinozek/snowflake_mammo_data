@@ -70,19 +70,19 @@ kNN and neural network results.
 <img src="docs/figures/01_class_balance.png" width="400">
 *516 benign (53.7%) and 445 malignant (46.3%) cases.*
 
-![Age by severity](docs/figures/02_age_by_severity.png)
+<img src="docs/figures/02_age_by_severity.png" width="400">
 *Malignancy rises with age*
 
-![Malignancy by feature](docs/figures/03_malignancy_by_feature.png)
+<img src="docs/figures/03_malignancy_by_feature.png" width="400">
 *Irregular masses are malignant in 78.8% of cases (315 of 400), versus about 17% for round and oval. Counts (n) are shown on each bar.*
 
-![Missing values](docs/figures/04_missing_values.png)
+<img src="docs/figures/04_missing_values.png" width="400">
 *Missing values per column: BI-RADS 2, age 5, shape 31, margin 48, density 76.*
 
-![Spearman correlation](docs/figures/05_spearman.png)
+<img src="docs/figures/05_spearman.png" width="400">
 *Ordered variables only (age, density, BI-RADS, severity). Shape and margin are nominal.*
 
-![kNN k curve](docs/figures/06_knn_k_curve.png)
+<img src="docs/figures/06_knn_k_curve.png" width="400">
 *Cross-validated ROC-AUC for different numbers of neighbours (training rows only).*
 
 ### Model results
