@@ -55,3 +55,41 @@ endorsed by the dataset creators or UCI.
 | VARIANT and FLATTEN | load and unpack the data dictionary | sql/08_variant_json.sql |
 |Snowpark DataFrame API, to_pandas | | 01_snowpark_eda.ipynb |
 |scikit-learn on Snowflake-sourced data and write_pandas | predictions table | 02_models.ipynb |
+
+## Results
+Statistics, 
+Plots: see docs/
+kNN and neural network results.
+
+## Limitations
+- Models use complete cases (n = 831). The 130 excluded rows have a lower
+  malignancy rate (32.3% vs 48.5%), so results may not transfer to cases
+  with missing descriptors.
+- 831 rows give wide uncertainty
+- Hyperparameters were tuned on the same data, so the cross-validation scores are slightly optimistic.
+- BI-RADS is not used in the main models.
+
+## How to reproduce
+(Planned: run the SQL files in order, then the notebooks.)
+
+1. Create a Snowflake trial account (Enterprise).
+2. Create a virtual environment and run pip install -r requirements.txt.
+3. Create a connections.toml entry and a .env file (see .env.example).
+4. Run in this order:
+
+| Step | File | Creates |
+|---|---|---|
+| 1 | sql/01_setup.sql | warehouse, credit monitor, database, schemas |
+| 2 | sql/02_load_raw.sql | stage and raw table. Note: upload the data file to the stage, then run the COPY INTO |
+| 3 | sql/03_clean.sql | lookup tables, clean table, labelled view |
+| 4 | sql/04_quality_checks.sql | quality checks, model A and B views |
+| 5 | sql/05_analysis.sql | analysis queries and views |
+| 6 | sql/06_governance.sql | read-only analyst role |
+| 7 | sql/07_clone_time_travel.sql | clone and Time Travel demo |
+| 8 | sql/08_variant_json.sql | JSON data dictionary |
+| 9 | python/01_snowpark_translations.py | checks Snowpark against the SQL |
+| 10 | notebooks/01_snowpark_eda.ipynb | statistics and plots |
+| 11 | notebooks/02_models.ipynb | models, writes `analytics.predictions` |
+| 12 | sql/09_model_eval.sql | model evaluation views |
+
+
